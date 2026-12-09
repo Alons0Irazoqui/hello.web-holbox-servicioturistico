@@ -1,0 +1,15 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.holboxturisticotransfer.com"
+        }
+      ],
+      "destination": "https://holboxturisticotransfer.com/$1",
+      "permanent": true
+    }
+  ]
+}
